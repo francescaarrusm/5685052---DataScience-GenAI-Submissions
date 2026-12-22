@@ -7,3 +7,5 @@ This repository contains all assignment notebooks, data analysis, and code devel
 ###  Neural Networks and Deep Learning
 ###  Transformers
 ###  Gen AI Agentic Workflows
+###  In-class Test (u5685052_inclass_test_submission)
+###  Consulting Toolkit
